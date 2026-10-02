@@ -1,7 +1,7 @@
-# Home Is Where the Heartwood Is — repo guide for Claude Code
+# Homegrown — repo guide for Claude Code
 
-(Project formerly "White Pine Homecoming". The repo and live URL keep the
-White-Pine name.)
+(Project formerly "White Pine Homecoming", then "Home Is Where the Heartwood
+Is". The repo and live URL keep the White-Pine name.)
 
 A one-page concept site for a wooden surfboard residency hosted at the Art Complex
 Museum (ACM) in Duxbury, Massachusetts. Built by Rich Blundell. Static HTML, no
@@ -24,13 +24,16 @@ stage. Nothing here is a commitment.
 - The ACM is the proposed host and has expressed enthusiasm. Everyone else (Levitate Music
   Festival and its emerging artists program, a high school wood arts program such
   as Duxbury High School, a white pine source, surf shops) is a *potential* partner.
-- Residency details: an 8-month artist residency at the ACM, Fall 2026 to
-  Summer 2027. Rich is in physical residence only as necessary: fall (1 week,
+- Residency details: an intermittent 8-month artist residency at the ACM, Fall
+  2026 to Summer 2027, paced by the drying of the wood and the school calendar. Rich is in physical residence only as necessary: fall (1 week,
   find the tree, mill, season), winter (2 weeks, design, cut frames), spring
   (2 weeks, milling), early summer (1 month, rocker table, start building), a
   month for the community build with students when it fits the school year,
   then a big opening and exhibition in mid-summer 2027.
 - Do not name Scott Woodruff or Stick Figure. The musician board stays generic.
+- Young people take part in stages of the work at board building camps, mentored
+  by Rich. Do NOT say students build a finished board themselves: a showable
+  board takes years of experience.
 - Don't commit either way on whether the residency boards will be surfed. Photos
   of Rich's earlier boards in the water are fine (In the Water group); don't
   caption them as the residency boards.
