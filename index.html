@@ -151,6 +151,15 @@
   .about p{color:var(--text2);max-width:62ch}
   .about p+p{margin-top:12px}
   .about h2{margin-bottom:16px}
+
+.playlist{list-style:none;margin:.65rem 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
+.pl-item{display:block;border:0;opacity:.6;transition:opacity .15s ease}
+.pl-item:hover,.pl-item:focus-visible,.pl-item[aria-current="true"]{opacity:1}
+.playlist img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;filter:none}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:40rem){.playlist{grid-template-columns:repeat(3,1fr)}}
+.vframe{position:relative;aspect-ratio:16/9;background:var(--night);border-radius:3px;overflow:hidden}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .film{margin-top:clamp(36px,5vw,56px)}
   .film .frame{position:relative;aspect-ratio:16/9;background:var(--night);border-radius:3px;overflow:hidden}
   .film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -283,6 +292,17 @@
       <li><figure><button type="button" class="ph" data-full="gallery/rich-with-the-board.jpg" data-cap="Tung oil goes on, and the grain comes up like it has been waiting all summer to be seen." aria-label="Open photo: Tung oil goes on, and the grain comes up like it has been waiting all summer to be seen."><img src="gallery/rich-with-the-board-t.jpg" alt="Tung oil goes on, and the grain comes up like it has been waiting all summer to be seen." loading="lazy"></button><figcaption><span class="step">Oil the wood</span></figcaption></figure></li>
       <li><figure><button type="button" class="ph" data-full="gallery/almost-done-v2.jpg" data-cap="Almost done." aria-label="Open photo: Almost done."><img src="gallery/almost-done-v2-t.jpg" alt="Almost done." loading="lazy"></button><figcaption><span class="step">Almost done</span></figcaption></figure></li>
     </ol>
+    <div class="videos">
+      <p class="eyebrow" style="margin-top:clamp(36px,5vw,56px)">Wooden Surfboard Videos</p>
+      <div class="vframe">
+        <iframe name="wpvid" src="https://www.youtube-nocookie.com/embed/3fkcW-6Njjs?list=PLelokelzf5vA&rel=0" title="Wooden Surfboard Videos playlist on YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <ol class="playlist" aria-label="Videos in this playlist">
+        <li><a class="pl-item" href="https://www.youtube-nocookie.com/embed/3fkcW-6Njjs?list=PLelokelzf5vA&rel=0&autoplay=1" target="wpvid" data-id="3fkcW-6Njjs" aria-current="true"><img src="https://i.ytimg.com/vi/3fkcW-6Njjs/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="sr-only">Every Tree Tells a Story</span></a></li>
+        <li><a class="pl-item" href="https://www.youtube-nocookie.com/embed/qGKEyjHKRjo?list=PLelokelzf5vA&rel=0&autoplay=1" target="wpvid" data-id="qGKEyjHKRjo"><img src="https://i.ytimg.com/vi/qGKEyjHKRjo/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="sr-only">Perfecting the Hollow Wooden Surfboard Form</span></a></li>
+        <li><a class="pl-item" href="https://www.youtube-nocookie.com/embed/9oCCtz0nbLE?list=PLelokelzf5vA&rel=0&autoplay=1" target="wpvid" data-id="9oCCtz0nbLE"><img src="https://i.ytimg.com/vi/9oCCtz0nbLE/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><span class="sr-only">Pelagic Pulses</span></a></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -508,6 +528,9 @@
   lb.addEventListener('touchend',function(e){if(x0===null||list.length<2)return;var dx=e.changedTouches[0].clientX-x0;
     if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));x0=null});
 })();
+</script>
+<script>
+(function(){var it=document.querySelectorAll('.pl-item');it.forEach(function(el){el.addEventListener('click',function(){it.forEach(function(x){x.removeAttribute('aria-current')});el.setAttribute('aria-current','true');});});})();
 </script>
 </body>
 </html>
